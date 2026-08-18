@@ -4,6 +4,6 @@ This is the Fall 2026 edition of the CS61B textbook. This book is intended as a 
 
 If you are interested in a serious data structures textbook that covers the topics of this class, we recommend:
 
-* Algorithms, 4th edition by Robert Sedgwick, Kevin Wayne
+* Algorithms, 4th edition by Robert Sedgewick, Kevin Wayne
 * Algorithms Illuminated by Tim Roughgarden
 * The Art of Computer Programming (Volume 3) by Donald Knuth
