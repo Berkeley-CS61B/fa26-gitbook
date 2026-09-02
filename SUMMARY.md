@@ -9,6 +9,7 @@
   * [1.3 Java Workflow](1.-introduction/1.3-java-workflow.md)
 * [2. Defining and Using Classes](2.-defining-and-using-classes.md)
 * [3. References, Recursion, and Lists](3.-references-recursion-and-lists.md)
+* [4. IntLists](4.-intlists.md)
 * [5. Testing](5.-testing.md)
 * [6. SLLists](6.-sllists.md)
 * [7. DLLists and Arrays](7.-dllists-and-arrays.md)
