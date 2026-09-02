@@ -1,2 +1,0 @@
-# 13. Asymptotics III 
-
